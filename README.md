@@ -41,7 +41,20 @@ Windsurfing and a good book.
 
 ## GitHub stats
 
-<p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JanKolo04&exclude_repo=KNN-Image-Classification&hide_border=true&layout=compact&langs_count=8" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&theme=github_dark" />
+    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&theme=default" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JanKolo04&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&hide_border=true&border_radius=10&hide_title=true&theme=github_dark" />
+    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JanKolo04&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&hide_border=true&border_radius=10&hide_title=true&theme=default" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&theme=github-dark-blue" />
+    <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&theme=default" />
+  </picture>
 </p>
