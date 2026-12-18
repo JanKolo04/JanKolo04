@@ -7,7 +7,7 @@
 
 I lead the design and delivery of web systems built on **Laravel** and **PrestaShop**: from architecture and data modelling, through integrations with external systems, to code review and production releases. I care about maintainable code, clear boundaries between modules and solutions that still make sense a year after launch.
 
-🔭 **Currently working on OpenMes** – a manufacturing execution system (MES) for tracking and managing production.
+🔭 **Currently working on [OpenMes](https://github.com/Mes-Open/OpenMes)** – an open-source manufacturing execution system (MES) for tracking and managing production ([getopenmes.com](https://getopenmes.com)).
 
 ## What I do
 
@@ -43,8 +43,8 @@ Windsurfing and a good book.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&theme=github_dark" />
-    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&commits_year=2026&theme=github_dark" />
+    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JanKolo04&show_icons=true&count_private=true&hide_border=true&border_radius=10&rank_icon=github&hide_title=true&commits_year=2026&theme=default" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JanKolo04&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&hide_border=true&border_radius=10&hide_title=true&theme=github_dark" />
@@ -54,7 +54,7 @@ Windsurfing and a good book.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&theme=github-dark-blue" />
-    <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&starting_year=2026&theme=github-dark-blue" />
+    <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=JanKolo04&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&starting_year=2026&theme=default" />
   </picture>
 </p>
