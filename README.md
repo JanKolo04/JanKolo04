@@ -7,6 +7,8 @@
 
 I lead the design and delivery of web systems built on **Laravel** and **PrestaShop**: from architecture and data modelling, through integrations with external systems, to code review and production releases. I care about maintainable code, clear boundaries between modules and solutions that still make sense a year after launch.
 
+🔭 **Currently working on OpenMes** – a manufacturing execution system (MES) for tracking and managing production.
+
 ## What I do
 
 - **System architecture** – designing scalable Laravel applications with a clean service layer, well-defined domain boundaries and test coverage that supports safe changes.
